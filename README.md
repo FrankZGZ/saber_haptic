@@ -12,3 +12,5 @@ Get more information from the Meta Quest Developer Documentation
 
 选择场景：ObjectDetection
 
+按钮点击：手柄点到按钮，按下a键确认
+
